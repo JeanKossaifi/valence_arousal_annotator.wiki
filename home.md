@@ -14,8 +14,8 @@ If you use, please cite the paper:
 Please note that it is made publicly available **for research purposes only**.
 
 # How to
-1 [Install the annotation tool](https://github.com/JeanKossaifi/valence_arousal_annotator/wiki/install)
-2 [Setting up your data for annotation](https://github.com/JeanKossaifi/valence_arousal_annotator/wiki/setup)
-3 [Deploy the annotation tool](https://github.com/JeanKossaifi/valence_arousal_annotator/wiki/deploy)
-4 [Use the annotation tool efficiently](https://github.com/JeanKossaifi/valence_arousal_annotator/wiki/use)
-5 [Export the annotated data](https://github.com/JeanKossaifi/valence_arousal_annotator/wiki/export)
+* [1) Install the annotation tool](https://github.com/JeanKossaifi/valence_arousal_annotator/wiki/install)
+* [2) Setting up your data for annotation](https://github.com/JeanKossaifi/valence_arousal_annotator/wiki/setup)
+* [3) Deploy the annotation tool](https://github.com/JeanKossaifi/valence_arousal_annotator/wiki/deploy)
+* [4) Use the annotation tool efficiently](https://github.com/JeanKossaifi/valence_arousal_annotator/wiki/use)
+* [5) Export the annotated data](https://github.com/JeanKossaifi/valence_arousal_annotator/wiki/export)
