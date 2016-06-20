@@ -24,3 +24,7 @@ Until you have annotated all frames, at which point you will be notified by a po
 
  Now the `save as done` button is highlighted and you can save the annotations for that video by pressing enter.
 ![submit_annotations](https://github.com/JeanKossaifi/valence_arousal_annotator/blob/master/images/done.png)
+
+## Next
+[Export the annotated data](https://github.com/JeanKossaifi/valence_arousal_annotator/wiki/export)
+
