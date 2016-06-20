@@ -61,3 +61,6 @@ python deploy.py
 ```
 This will launch the server on port 555555 (edit the script to change).
 
+## Next
+[Use the annotation tool efficiently](https://github.com/JeanKossaifi/valence_arousal_annotator/wiki/use)
+
