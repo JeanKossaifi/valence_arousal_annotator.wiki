@@ -54,3 +54,6 @@ root
 .....             [optional: video2.json]
 ```
 etc
+
+## Next
+[Deploy the annotation tool](https://github.com/JeanKossaifi/valence_arousal_annotator/wiki/deploy)
