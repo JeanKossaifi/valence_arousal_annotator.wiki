@@ -6,7 +6,7 @@ If you use, please cite the paper:
 @article{kossaifi_AFEWVA,
     author = {J. Kossaifi and G. Tzimiropoulos and S. Todorovic and M. Pantic},
     journal = {Image and Vision Computing},
-    title = {AFEW-VA for Valence and Arousal estimation In-The-Wild, submitted},
+    title = {AFEW-VA database for Valence and Arousal estimation In-The-Wild, submitted},
     year = {2016},
 }
 ```
